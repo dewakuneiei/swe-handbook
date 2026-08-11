@@ -7,6 +7,7 @@
 
 ## Contents
 
+- [🔍 Quick Name Lookup — "what is this thing called?"](#-quick-name-lookup)
 - [1. URL as State — the modal survives a refresh](#1-url-as-state)
   - [1.1 Query Param State Sync — the easy way](#11-query-param-state-sync-the-easy-way)
   - [1.2 Background Location — a modal on top of the old page](#12-background-location-pattern)
@@ -14,6 +15,39 @@
   - [1.4 Shareable URL](#14-shareable--bookmarkable-url)
 - [2. ID Design](#2-id-design-in-urls)
 - [3. Pagination](#3-pagination)
+
+---
+
+# 🔍 Quick Name Lookup
+
+Do you remember the feature but not the name? Start here. Copy the search words and go find a tutorial.
+
+## The modal that survives a refresh
+
+| I want | Real name | Search for this |
+|---|---|---|
+| The big idea | **URL as State** | `url as state` / `url as source of truth` |
+| The easy way | **Query Param State Sync** | `sync state with url query params react` |
+| Modal on top of the old page | **Background Location** | `react router modal background location` |
+| The Next.js way | **Intercepting Routes** (+ **Parallel Routes**) | `next.js intercepting routes modal` |
+| A link that opens an inner state | **Deep linking** | `deep linking web app` |
+
+Other words people use for the same thing: *URL-driven UI*, *modal routes*, *route-based modal*, *state in the URL*.
+In React Router the real variable is called `state.backgroundLocation`. In Next.js the folder is called `@modal`.
+
+**If you only remember one word, remember `URL as State`.** The other three are just ways to build it.
+
+## Everything else in this file
+
+| I want | Real name | Search for this |
+|---|---|---|
+| Short id + nice title in the URL | **Hybrid ID (id + slug)** | `id and slug in url seo` |
+| `cus_123` style ids | **Prefixed ID** | `prefixed resource ids api stripe` |
+| Random unguessable id | **UUID / opaque ID** | `uuid vs sequential id api security` |
+| Guessing other people's ids | **IDOR / enumeration attack** | `idor enumeration attack rest api` |
+| Infinite scroll paging | **Cursor-based pagination** | `cursor based pagination api` |
+| Page 1, 2, 3 paging | **Offset-based pagination** | `offset pagination limit offset` |
+| Filters that stay after a refresh | **Bookmarkable / shareable URL** | `shareable url filter state` |
 
 ---
 
@@ -45,6 +79,8 @@ The click only changes the URL. After that, the UI just draws whatever the URL d
 ---
 
 ## 1.1 Query Param State Sync (the easy way)
+
+> 🔍 **Also called:** state in the URL, search params as state · **Search:** `sync state with url query params react` · **Key API:** `useSearchParams`
 
 **Rule:** Keep small UI state in the query string. Which modal is open, which filters are on, which tab is active.
 
