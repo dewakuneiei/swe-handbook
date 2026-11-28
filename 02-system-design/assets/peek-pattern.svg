@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+  <title id="title">Peek Pattern: showing part of the next card</title>
+  <desc id="desc">A comparison of a horizontal card row without a visible next card and a row using the Peek Pattern, where the next card is partially visible to suggest horizontal scrolling.</desc>
+  <defs>
+    <clipPath id="leftViewport"><rect x="78" y="205" width="500" height="220" rx="18"/></clipPath>
+    <clipPath id="rightViewport"><rect x="622" y="205" width="500" height="220" rx="18"/></clipPath>
+    <linearGradient id="artOne" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B8D8E8"/><stop offset="1" stop-color="#657FBA"/></linearGradient>
+    <linearGradient id="artTwo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7D6A5"/><stop offset="1" stop-color="#D98C78"/></linearGradient>
+    <linearGradient id="artThree" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C7E7D2"/><stop offset="1" stop-color="#6DAB93"/></linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#475569" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+
+  <rect width="1200" height="610" rx="24" fill="#F8FAFC"/>
+  <text x="60" y="65" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="700" fill="#0F172A">Peek Pattern (Card Peeking)</text>
+  <text x="60" y="99" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" fill="#475569">A small part of the next card acts as a visual cue that more content is available horizontally.</text>
+
+  <!-- Left: no peek -->
+  <rect x="54" y="135" width="540" height="350" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="82" y="174" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700" fill="#334155">Without a peek</text>
+  <text x="82" y="195" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#64748B">The next card is not visible.</text>
+  <rect x="78" y="205" width="500" height="220" rx="18" fill="#E2E8F0"/>
+  <g clip-path="url(#leftViewport)">
+    <rect x="102" y="229" width="452" height="172" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="118" y="245" width="136" height="140" rx="10" fill="url(#artOne)"/>
+    <circle cx="188" cy="289" r="25" fill="#F8FAFC" opacity=".72"/>
+    <path d="M132 357 L169 319 L194 340 L216 317 L241 357 Z" fill="#365477" opacity=".55"/>
+    <text x="274" y="275" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Featured article</text>
+    <rect x="274" y="291" width="210" height="8" rx="4" fill="#CBD5E1"/>
+    <rect x="274" y="307" width="184" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="274" y="323" width="196" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="274" y="351" width="86" height="24" rx="12" fill="#E2E8F0"/>
+  </g>
+  <rect x="78" y="205" width="500" height="220" rx="18" fill="none" stroke="#94A3B8" stroke-dasharray="5 6"/>
+  <text x="328" y="455" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#64748B">No obvious hint to swipe</text>
+
+  <!-- Right: peek -->
+  <rect x="606" y="135" width="540" height="350" rx="20" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+  <text x="634" y="174" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700" fill="#1D4ED8">With the Peek Pattern</text>
+  <text x="634" y="195" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#64748B">Part of the next card remains visible.</text>
+  <rect x="622" y="205" width="500" height="220" rx="18" fill="#E2E8F0"/>
+  <g clip-path="url(#rightViewport)">
+    <rect x="646" y="229" width="380" height="172" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="662" y="245" width="136" height="140" rx="10" fill="url(#artTwo)"/>
+    <circle cx="729" cy="291" r="25" fill="#FFF7ED" opacity=".8"/>
+    <path d="M676 357 L711 321 L737 340 L760 316 L785 357 Z" fill="#9A5D54" opacity=".55"/>
+    <text x="818" y="275" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Featured article</text>
+    <rect x="818" y="291" width="178" height="8" rx="4" fill="#CBD5E1"/>
+    <rect x="818" y="307" width="160" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="818" y="323" width="170" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="818" y="351" width="86" height="24" rx="12" fill="#E2E8F0"/>
+
+    <rect x="1042" y="229" width="380" height="172" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="1058" y="245" width="136" height="140" rx="10" fill="url(#artThree)"/>
+    <circle cx="1125" cy="291" r="25" fill="#F0FDF4" opacity=".8"/>
+    <path d="M1072 357 L1108 321 L1134 340 L1156 316 L1181 357 Z" fill="#397A65" opacity=".55"/>
+    <text x="1214" y="275" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Next article</text>
+  </g>
+  <rect x="622" y="205" width="500" height="220" rx="18" fill="none" stroke="#60A5FA" stroke-dasharray="5 6"/>
+  <path d="M1080 180 L1080 216" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="906" y="151" width="205" height="28" rx="14" fill="#DBEAFE"/>
+  <text x="1008" y="170" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" fill="#1D4ED8">Next card partially visible</text>
+  <text x="872" y="455" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#1D4ED8">A visual cue that more content is available</text>
+
+  <!-- Direction hint -->
+  <path d="M415 535 H785" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M785 535 H415" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="600" y="570" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#475569">Swipe or scroll horizontally</text>
+</svg>
